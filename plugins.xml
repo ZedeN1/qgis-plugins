@@ -40,7 +40,7 @@ Features:
     <deprecated>False</deprecated>
     <tags>search,replace,attributes,field,edit,regex,batch</tags>
   </pyqgis_plugin>
-  <pyqgis_plugin name="EVY LIDAR Downloader" version="0.05">
+  <pyqgis_plugin name="EVY LIDAR Downloader" version="0.06">
     <description>Download LiDAR DTM tiles for England, Scotland and Wales from the EVY LiDAR cache (EVY network only), with optional VRT, pyramids, merge and format conversion.</description>
     <about>For use inside EVY: downloads through the EVY LiDAR cache (mapcache), so a tile fetched once is local for everyone. Pick an area (polygon layer or extent), choose one or more of the cached DTMs and download the tiles into a folder:
 - England: EA LIDAR Composite DTM 2022 (1 m, 2 m)
@@ -56,7 +56,7 @@ Options:
 - Convert to GeoTIFF, ASCII Grid (.asc) or ESRI Float (.flt)
 
 Also adds Processing Toolbox algorithms (EVY LIDAR Downloader): Download LiDAR tiles, for batch runs and models, and Convert raster to FLT / ASC / GeoTIFF for any raster.</about>
-    <version>0.05</version>
+    <version>0.06</version>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <author_name>Pavel Diptan</author_name>
@@ -64,7 +64,7 @@ Also adds Processing Toolbox algorithms (EVY LIDAR Downloader): Download LiDAR t
     <homepage>https://github.com/ZedeN1/EVYLidarDownloader</homepage>
     <tracker>https://github.com/ZedeN1/EVYLidarDownloader/issues</tracker>
     <repository>https://github.com/ZedeN1/EVYLidarDownloader</repository>
-    <download_url>https://github.com/ZedeN1/LiDARFetcherUK/releases/download/v0.05/LiDARFetcherUK.0.05.zip</download_url>
+    <download_url>https://github.com/ZedeN1/EVYLidarDownloader/releases/download/v0.06/EVYLidarDownloader.0.06.zip</download_url>
     <experimental>True</experimental>
     <deprecated>False</deprecated>
     <tags>lidar,dtm,download,environment agency,england,scotland,wales,elevation,vrt,flt,asc,evy</tags>
